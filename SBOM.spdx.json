@@ -2,16 +2,28 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-11-06T09:07:42Z",
+    "created": "2026-11-10T02:29:02Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "tinycbor-v25.12.00-pvw2",
+  "name": "tinycbor-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/d56fcfa8-149b-4623-99c8-4c00291a74e9",
+  "documentNamespace": "https://nxp.com/spdx/ec51b664-5a23-43a9-94d4-1d0404551da9",
   "packages": [
+    {
+      "SPDXID": "SPDXRef-package-ec51b664-5a23-43a9-94d4-1d0404551da9",
+      "name": "tinycbor",
+      "versionInfo": "v26.12.00",
+      "licenseConcluded": "(MIT)",
+      "licenseDeclared": "(MIT)",
+      "downloadLocation": "https://github.com/nxp-mcuxpresso/tinycbor",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
     {
       "SPDXID": "SPDXRef-package-c10ed98a-b888-4b06-89f8-6d52bf5e019a",
       "name": "tinycbor",
@@ -30,30 +42,18 @@
         }
       ],
       "filesAnalyzed": false
-    },
-    {
-      "SPDXID": "SPDXRef-package-d56fcfa8-149b-4623-99c8-4c00291a74e9",
-      "name": "tinycbor",
-      "versionInfo": "v25.12.00-pvw2",
-      "licenseConcluded": "(MIT)",
-      "licenseDeclared": "(MIT)",
-      "downloadLocation": "https://github.com/nxp-mcuxpresso/tinycbor",
-      "originator": "Organization: NXP",
-      "supplier": "NOASSERTION",
-      "externalRefs": [],
-      "filesAnalyzed": false
     }
   ],
   "relationships": [
     {
-      "spdxElementId": "SPDXRef-package-d56fcfa8-149b-4623-99c8-4c00291a74e9",
-      "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-c10ed98a-b888-4b06-89f8-6d52bf5e019a"
-    },
-    {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-d56fcfa8-149b-4623-99c8-4c00291a74e9"
+      "relatedSpdxElement": "SPDXRef-package-ec51b664-5a23-43a9-94d4-1d0404551da9"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-ec51b664-5a23-43a9-94d4-1d0404551da9",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-c10ed98a-b888-4b06-89f8-6d52bf5e019a"
     }
   ]
 }
